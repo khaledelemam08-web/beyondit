@@ -105,3 +105,26 @@ figcaption{text-align:center;font-weight:800;font-size:10pt;color:var(--muted)}
 .dark .sf{color:rgb(255 255 255/.55)}
 
 @media print{body{background:none}.dbar{display:none}.deck{zoom:1;padding:0;gap:0;display:block}.slide{border-radius:0;box-shadow:none;page-break-after:always}.slide:last-child{page-break-after:auto}}
+
+/* ---- the dark brand look: every slide on near-black wine, cards in wine, cream text ---- */
+body{background:#0f0305;color:#f6ebe0}
+.slide{background:radial-gradient(900px 500px at 90% -10%,#33101a 0,transparent 60%),#1a0509;color:#f6ebe0;box-shadow:0 6px 30px rgb(0 0 0/.4)}
+.dark{background:radial-gradient(900px 500px at 85% 0%,#4a1420 0,transparent 65%),#1a0509}
+.dbar{background:#120306;border-bottom:1px solid rgb(243 220 192/.1)}
+.kick,.dark .kick{background:rgb(243 220 192/.12);color:#f3dcc0}
+ul.bl li,.dark ul.bl li,.who3 div,.map div{background:#2b0b12;border:.3mm solid rgb(243 220 192/.1);box-shadow:none}
+.who3 span,.map span:last-child{color:rgb(243 220 192/.62)}
+.prom4 div{background:#35101a;border:.3mm solid rgb(243 220 192/.1)}
+.prom4 b{color:#f3dcc0}
+.note{background:#f3dcc0;color:#2a0a10}
+figcaption{color:rgb(243 220 192/.7)}
+.sf,.dark .sf{color:rgb(243 220 192/.5)}
+.brand.mini,.dark .brand.mini{color:#f3dcc0}
+.cover h1 em{color:#e9c46a}
+.btn.pri{background:#f3dcc0;color:#2a0a10}
+.btn.ghost{border-color:rgb(243 220 192/.25);color:#f6ebe0}
+.shot,.phone,.cmedia .laptop{border-color:#0d0204}
+.brand{flex-direction:row;align-items:center;gap:.22em}
+.brand .mk{height:1.5em;width:auto;flex:none}
+.brand .wm{display:inline-flex;flex-direction:column}
+.brand.mini .mk{height:1.1em}

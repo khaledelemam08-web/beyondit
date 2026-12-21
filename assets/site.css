@@ -1,5 +1,6 @@
-/* Beyond IT showcase — home page. Wine and cream, Anton for the wordmark, Cairo for headings, Tajawal for text. */
-:root{--wine:#3d0710;--wine2:#6e1222;--deep:#1f0409;--cream:#fbf3e8;--sand:#ead0ad;--rose:#a8323f;--mint:#b5e6cf;--gold:#ecd9a0;--ink:#2a0a10;--muted:#6b5354}
+/* Beyond IT showcase — home page. The brand's dark wine: near-black wine pages, wine cards, cream text and buttons;
+   Anton for the wordmark (with the line-drawn B), Cairo for headings, Tajawal for text. */
+:root{--wine:#1a0509;--wine2:#3b0d16;--deep:#120306;--card:#2b0b12;--card2:#35101a;--line:rgb(243 220 192/.1);--cream:#1a0509;--sand:#f3dcc0;--rose:#a8323f;--mint:#b5e6cf;--gold:#e9c46a;--ink:#f6ebe0;--muted:rgb(243 220 192/.62)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Tajawal,'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -83,3 +84,30 @@ h3{font-size:20px;font-weight:800}
   .sec{padding:54px 0}
 }
 @media(max-width:520px){.prom{grid-template-columns:1fr}.btn{padding:12px 18px;font-size:16px}.bar .acts{display:none}}
+
+/* ---- the dark brand look (overrides the light sections above) ---- */
+body{background:var(--wine);color:var(--ink)}
+.dark{background:radial-gradient(1200px 600px at 85% -10%,#3a0c15 0,transparent 60%),var(--wine);color:var(--ink)}
+.sec.alt{background:#200710}
+.card,.feat,.steps li{background:var(--card);border:1px solid var(--line);box-shadow:none}
+.card img{border-color:var(--line)}
+.feat .ic{background:rgb(243 220 192/.08)}
+.prom div{background:var(--card2);border:1px solid var(--line)}
+.kick,.dark .kick{background:rgb(243 220 192/.12);color:var(--sand)}
+.steps .n{background:var(--sand);color:var(--wine)}
+.gal figure{background:var(--card);border-color:var(--line)}
+.btn.pri{background:var(--sand);color:#2a0a10}
+.btn.ghost{border-color:rgb(243 220 192/.22);color:var(--ink);background:transparent}
+.btn.ghost:hover{background:rgb(243 220 192/.06)}
+.langs{background:transparent;border:1px solid rgb(243 220 192/.18)}
+.langs a{color:var(--ink)}
+.langs a.on{background:var(--sand);color:#2a0a10}
+.badges li{background:transparent;border-color:rgb(243 220 192/.18)}
+h1 em{color:var(--gold)}
+.laptop,.phone{border-color:#0d0204}
+.foot{background:#120306;border-top:1px solid var(--line)}
+
+/* the logo: the line-drawn B beside the wordmark */
+.brand{flex-direction:row;align-items:center;gap:.22em}
+.brand .mk{height:1.5em;width:auto;flex:none;color:var(--sand)}
+.brand .wm{display:inline-flex;flex-direction:column}
