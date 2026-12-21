@@ -109,5 +109,5 @@ h1 em{color:var(--gold)}
 
 /* the logo: the line-drawn B beside the wordmark */
 .brand{flex-direction:row;align-items:center;gap:.22em}
-.brand .mk{height:1.5em;width:auto;flex:none;color:var(--sand)}
+.brand .mk{display:inline-block;height:1.5em;width:.95em;flex:none;background:url(mark.png) center/contain no-repeat}
 .brand .wm{display:inline-flex;flex-direction:column}
