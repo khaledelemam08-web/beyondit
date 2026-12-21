@@ -109,5 +109,13 @@ h1 em{color:var(--gold)}
 
 /* the logo: the line-drawn B beside the wordmark */
 .brand{flex-direction:row;align-items:center;gap:.22em}
-.brand .mk{display:inline-block;height:1.5em;width:.95em;flex:none;background:url(mark.png) center/contain no-repeat}
+.brand .mk{height:1.5em;width:auto;flex:none;color:var(--sand,#f3dcc0)}
 .brand .wm{display:inline-flex;flex-direction:column}
+
+/* the emblem: the Beyond IT logo above the wordmark, centered (contact section, last slide) */
+.emblem{display:flex;flex-direction:column;align-items:center;gap:10px}
+.emblem .mk2{display:block;height:86px;aspect-ratio:352/559;background:url(mark.png) center/contain no-repeat}
+.emblem .brand{text-align:center}
+.emblem .brand .wm{align-items:center}
+
+.contact .emblem{margin-bottom:14px}
